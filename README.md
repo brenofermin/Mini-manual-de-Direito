@@ -1,2 +1,11 @@
-# Mini-manual-de-Direito
-Repositório dedicado ao desenvolvimento de um mini manual de Direito, reunindo conceitos fundamentais, princípios jurídicos e noções essenciais das principais áreas do Direito. O objetivo é oferecer um material introdutório, organizado e acessível para estudantes, iniciantes e interessados na área jurídica.
+# 🏛️ Mini Manual de Direito
+
+Bem-vindo! Este repositório é um guia prático para consulta rápida de temas jurídicos.
+
+## 📌 O que você encontra aqui:
+- **Resumos de Direito Civil:** Teoria geral e obrigações.
+- **Direito Penal:** Princípios e tipos penais.
+- **Modelos:** Peças processuais básicas.
+
+---
+*Organizado por Breno Fermin*
